@@ -1,3 +1,8 @@
+import figures.impl.Circle;
+import figures.Figure;
+import figures.impl.Square;
+import figures.impl.Triangle;
+
 import java.util.Arrays;
 
 public class Main {
@@ -12,15 +17,7 @@ public class Main {
         double sum = 0;
         for (Figure figure : figures) {
             double area = figure.calcArea();
-            if (figure instanceof Circle) {
-                System.out.println("Circle area is: " + area);
-            }
-            if (figure instanceof Square) {
-                System.out.println("Square area is: " + area);
-            }
-            if (figure instanceof Triangle) {
-                System.out.println("Triangle area is: " + area);
-            }
+            System.out.println(figure.getClass().getSimpleName() + " area is: " + area);
             sum += area;
         }
         System.out.println("Sum of areas is: " + sum);

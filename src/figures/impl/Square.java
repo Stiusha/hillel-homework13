@@ -1,15 +1,11 @@
+package figures.impl;
+
+import figures.Figure;
+
 public class Square implements Figure {
-    private int a;
+    private final int a;
 
     public Square(int a) {
-        this.a = a;
-    }
-
-    public int getA() {
-        return a;
-    }
-
-    public void setA(int a) {
         this.a = a;
     }
 
